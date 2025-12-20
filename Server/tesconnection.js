@@ -8,7 +8,7 @@ const { filldatabase } = require('./filldatabase');
 
 
         //await train.create({ train_no: 101, classA: "AC Chair Car", classB: "Sleeper", classC: "General", });
-        // await filldatabase();
+         await filldatabase();
 
         console.log("Connection succesfull");
 
